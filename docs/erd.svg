@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570">
+  <rect width="1100" height="570" rx="24" fill="#f8fafc"/>
+  <text x="55" y="58" fill="#111827" font-size="28" font-family="Arial, sans-serif" font-weight="700">Database ERD</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(70,105)">
+      <rect width="370" height="370" rx="14" fill="#fff" stroke="#6366f1" stroke-width="3"/>
+      <path d="M0 55 H370" stroke="#6366f1" stroke-width="3"/>
+      <text x="24" y="37" fill="#312e81" font-size="22" font-weight="700">MOVIES</text>
+      <g fill="#334155" font-size="17">
+        <text x="25" y="92"><tspan font-weight="700">PK</tspan><tspan x="85">id</tspan><tspan x="240">INTEGER</tspan></text>
+        <text x="85" y="132">title</text><text x="240" y="132">VARCHAR</text>
+        <text x="85" y="172">release_date</text><text x="240" y="172">DATE</text>
+        <text x="85" y="212">director</text><text x="240" y="212">VARCHAR</text>
+        <text x="85" y="252">genre</text><text x="240" y="252">VARCHAR</text>
+        <text x="85" y="292">poster_url</text><text x="240" y="292">VARCHAR</text>
+        <text x="85" y="332">created_at</text><text x="240" y="332">DATETIME</text>
+      </g>
+    </g>
+    <g transform="translate(660,80)">
+      <rect width="370" height="430" rx="14" fill="#fff" stroke="#10b981" stroke-width="3"/>
+      <path d="M0 55 H370" stroke="#10b981" stroke-width="3"/>
+      <text x="24" y="37" fill="#065f46" font-size="22" font-weight="700">REVIEWS</text>
+      <g fill="#334155" font-size="16">
+        <text x="25" y="90"><tspan font-weight="700">PK</tspan><tspan x="85">id</tspan><tspan x="245">INTEGER</tspan></text>
+        <text x="25" y="128"><tspan font-weight="700">FK</tspan><tspan x="85">movie_id</tspan><tspan x="245">INTEGER</tspan></text>
+        <text x="85" y="166">author</text><text x="245" y="166">VARCHAR</text>
+        <text x="85" y="204">content</text><text x="245" y="204">TEXT</text>
+        <text x="85" y="242">sentiment_label</text><text x="245" y="242">VARCHAR</text>
+        <text x="85" y="280">sentiment_score</text><text x="245" y="280">FLOAT</text>
+        <text x="85" y="318">sentiment_confidence</text><text x="245" y="318">FLOAT</text>
+        <text x="85" y="356">sentiment_model</text><text x="245" y="356">VARCHAR</text>
+        <text x="85" y="394">created_at</text><text x="245" y="394">DATETIME</text>
+      </g>
+    </g>
+    <path d="M440 275 H660" stroke="#64748b" stroke-width="3"/>
+    <text x="465" y="260" fill="#334155" font-size="25" font-weight="700">1</text>
+    <text x="625" y="260" fill="#334155" font-size="25" font-weight="700">N</text>
+    <text x="550" y="305" text-anchor="middle" fill="#64748b" font-size="16">has / belongs to</text>
+  </g>
+</svg>
+
